@@ -1,0 +1,25 @@
+
+=== Argoverse 2 Zero-Shot CenterPoint-PointPillar Tracking Results (<= 50m) ===
+            AMOTA  AMOTP (m)  MOTA@0.3     IDS        FN        FP
+car          6.05       0.36     13.64 2494.00 324458.00  16166.00
+truck        0.00       0.59      0.00   55.00  18937.00  22019.00
+bus          0.00       0.68      0.00   78.00   5966.00   3928.00
+pedestrian   0.00       0.52      0.00 1217.00 166566.00 105655.00
+bicycle      0.00       0.52      0.00   25.00  18523.00  12509.00
+motorcycle   0.00       0.35      0.00   75.00   6313.00  54529.00
+MEAN         1.01       0.50      2.27  657.33  90127.17  35801.00
+
+=== Tracking Error & Lost-Target Diagnostics (Threshold ~0.3) ===
+
+[range_bins]
+  0-15m     : Recall =  21.9%  (TP=92975 / GT=424951)
+  15-30m    : Recall =  30.6%  (TP=243598 / GT=795152)
+  30-50m    : Recall =  10.7%  (TP=115749 / GT=1079080)
+
+[point_bins]
+  1-5_pts   : Recall =   3.8%  (TP=9892 / GT=260435)
+  6-20_pts  : Recall =   8.7%  (TP=21928 / GT=253486)
+  >20_pts   : Recall =  23.6%  (TP=420502 / GT=1785262)
+
+Post-Occlusion (>3 frames) Lost-Target Re-ID Switches: 16987
+Short-Gap (<=3 frames) Association ID Switches:        11405
