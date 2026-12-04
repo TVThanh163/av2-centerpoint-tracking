@@ -1,0 +1,7 @@
+
+=== Tracker Persistence Ablation (max_age = [3, 5, 10], eval_range <= 50m) ===
+max_age  Window  MeanAMOTA  CarAMOTA  CarMOTA   CarIDS  PostOccIDS   Delta%  ShortGapIDS   TotalIDS
+--------------------------------------------------------------------------------------------------
+      3    0.3s      1.01%     6.05%   13.64%     2494       16987   +0.00%        11405      28392
+      5    0.5s      1.02%     6.13%   13.72%     2182       14056  -17.25%        11751      25807
+     10    1.0s      1.03%     6.18%   13.76%     2034       11756  -30.79%        12650      24406
