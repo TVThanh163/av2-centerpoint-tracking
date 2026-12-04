@@ -1,7 +1,7 @@
 # Zero-Shot Cross-Dataset 3D Multi-Object Tracking on Argoverse 2 with CenterPoint-PointPillar
 
 **Course:** ROB 535 / NAVARCH 565 — Self-Driving Cars: Perception and Control (University of Michigan, Fall 2026)  
-**Team:** Group 7 (`thanhvtr`)  
+**Team:** Group 7
 **Compute Environment:** University of Michigan Great Lakes HPC (`standard` CPU & `spgpu` NVIDIA A40 GPU)
 
 ---
